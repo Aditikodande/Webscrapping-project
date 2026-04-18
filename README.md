@@ -80,3 +80,6 @@ NumPy
 Matplotlib
 Seaborn
 BeautifulSoup
+
+📧 [aditikodande9@gmail.com](mailto:aditikodande9@gmail.com)
+🔗 [https://linkedin.com/in/aditi-kodande](https://linkedin.com/in/aditi-kodande)
