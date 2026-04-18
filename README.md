@@ -1,4 +1,5 @@
 ♟️ Chess Olympiad Data Analysis (2014–2022)
+
 📌 Project Overview
 
 This project focuses on analyzing team performance in the Chess Olympiad using data scraped from multiple Olympiad editions.
